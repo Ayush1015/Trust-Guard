@@ -19,7 +19,7 @@ The code prefers v2 local models if present and falls back to older local artifa
 
 Pre-existing model/data files remain unchanged from the earlier repository; their presence is not a license verification. The old Kaggle news/cybersecurity data has unresolved provenance. Do not redistribute it or use it commercially without checking permission. Training scripts are development harnesses. `training/bootstrap_nli.py` downloads hash-checked NLI files; `training/fetch_datasets.py` fetches the documented review/phishing datasets. Retraining is separate, and optional URL augmentation changes the resulting model. Do not load untrusted pickle/joblib files.
 
-See [local setup](SETUP_NOTES.txt) and [model/data notes](MODEL_NOTES.md). No API keys, new runtime databases, dependency directories or generated frontend builds are included in this update.
+See [local setup](docs/SETUP.md) and [model/data notes](docs/MODEL_NOTES.md). No API keys, new runtime databases, dependency directories or generated frontend builds are included in this update.
 
 ## Run locally
 
